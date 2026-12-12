@@ -50,9 +50,9 @@
 <text class="day-number" x="660.8571428571429" y="403.0">9</text>
 <rect x="682.8571428571429" y="385.0" width="165.71428571428572" height="265.0" fill="#ffffff" stroke="#ddd"/>
 <text class="day-number" x="826.5714285714287" y="403.0">10</text>
-<rect x="848.5714285714287" y="385.0" width="165.71428571428572" height="265.0" fill="#fbff00" stroke="#ddd"/>
+<rect x="848.5714285714287" y="385.0" width="165.71428571428572" height="265.0" fill="#ffffff" stroke="#ddd"/>
 <text class="day-number" x="992.2857142857144" y="403.0">11</text>
-<rect x="1014.2857142857143" y="385.0" width="165.71428571428572" height="265.0" fill="#f7f7ff" stroke="#ddd"/>
+<rect x="1014.2857142857143" y="385.0" width="165.71428571428572" height="265.0" fill="#fbff00" stroke="#ddd"/>
 <text class="day-number" x="1158.0" y="403.0">12</text>
 <rect x="20.0" y="650.0" width="165.71428571428572" height="265.0" fill="#fff7f9" stroke="#ddd"/>
 <text class="day-number" x="163.71428571428572" y="668.0">13</text>
@@ -98,8 +98,14 @@
 <text class="event" x="26.0" y="421.0">山下颯太: TOEIC</text>
 <rect x="187.71428571428572" y="407.0" width="494.14285714285717" height="18" fill="#e8daef" stroke="#b0b0b0"/>
 <text class="event" x="191.71428571428572" y="421.0">山﨑雄介: インフルエンザ</text>
-<rect x="187.71428571428572" y="672.0" width="659.8571428571429" height="18" fill="#d5f5e3" stroke="#b0b0b0"/>
-<text class="event" x="191.71428571428572" y="686.0">爲佐信彦: 旅行</text>
+<rect x="187.71428571428572" y="672.0" width="494.14285714285717" height="18" fill="#e8daef" stroke="#b0b0b0"/>
+<text class="event" x="191.71428571428572" y="686.0">郷田真佑: インターン</text>
+<rect x="187.71428571428572" y="693.0" width="659.8571428571429" height="18" fill="#d5f5e3" stroke="#b0b0b0"/>
+<text class="event" x="191.71428571428572" y="707.0">爲佐信彦: 旅行</text>
+<rect x="353.42857142857144" y="714.0" width="162.71428571428567" height="18" fill="#cfe8ff" stroke="#b0b0b0"/>
+<text class="event" x="357.42857142857144" y="728.0">上田 琉颯: 櫻坂</text>
+<rect x="353.42857142857144" y="735.0" width="162.71428571428567" height="18" fill="#f6ddcc" stroke="#b0b0b0"/>
+<text class="event" x="357.42857142857144" y="749.0">須藤 諒也: 櫻坂</text>
 <rect x="684.8571428571429" y="937.0" width="328.42857142857156" height="18" fill="#f6ddcc" stroke="#b0b0b0"/>
 <text class="event" x="688.8571428571429" y="951.0">山下颯太: プライベート</text>
 </svg>
